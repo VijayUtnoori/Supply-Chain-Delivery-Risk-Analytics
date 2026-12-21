@@ -1,0 +1,119 @@
+product_category_key,product_id,category_id,product_name,category_name,product_price
+1,19,2,Nike Men's Fingertrap Max Training Shoe,Soccer,124.99
+2,24,2,Elevation Training Mask 2.0,Soccer,79.99
+3,35,3,Adidas Brazuca 2014 Official Match Ball,Baseball & Softball,159.99
+4,37,3,Adidas Kids' F5 Messi Fg Soccer Cleat,Baseball & Softball,34.99
+5,44,3,Adidas Men's F10 Messi Trx Fg Soccer Cleat,Baseball & Softball,59.99
+6,58,4,Diamondback Boys' Insight 24 Performance Hybr,Basketball,299.99
+7,60,4,Sole E25 Elliptical,Basketball,999.99
+8,61,4,Diamondback Girls' Clarity 24 Hybrid Bike 201,Basketball,299.99
+9,78,5,Nike Kids' Grade School Kd Vi Basketball Shoe,Lacrosse,99.99
+10,93,5,Under Armour Men's Tech Ii T-shirt,Lacrosse,24.99
+11,116,6,Nike Men's Comfort 2 Slide,Tennis & Racquet,44.99
+12,127,7,Stiga Master Series St3100 Competition Indoor,Hockey,329.99
+13,134,7,Nike Women's Legend V-neck T-shirt,Hockey,25
+14,135,7,Nike Dri-fit Crew Sock 6 Pack,Hockey,22
+15,172,9,Nike Women's Tempo Shorts,Cardio Equipment,30
+16,191,9,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,99.99
+17,203,10,Gopro Hero3+ Black Edition Camera,Strength Training,399.99
+18,208,10,Sole E35 Elliptical,Strength Training,1999.99
+19,216,10,Yakima Doubledown Ace Hitch Mount 4-bike Rack,Strength Training,189
+20,226,11,Bowflex Selecttech 1090 Dumbbells,Fitness Accessories,599.99
+21,235,11,Under Armour Hustle Storm Medium Duffle Bag,Fitness Accessories,34.99
+22,249,12,Under Armour Women's Micro G Skulpt Running S,Boxing & Mma,54.97
+23,251,12,Brooks Women's Ghost 6 Running Shoe,Boxing & Mma,89.99
+24,258,12,Nike Women's Free 5.0 Tr Fit Prt 4 Training S,Boxing & Mma,94.99
+25,273,13,Under Armour Kids' Mercenary Slide,Electronics,27.99
+26,276,13,Under Armour Women's Ignite Slide,Electronics,31.99
+27,278,13,Under Armour Men's Compression Ev Sl Slide,Electronics,44.99
+28,282,13,Under Armour Women's Ignite Pip Vi Slide,Electronics,31.99
+29,295,38,Fitbit The One Wireless Activity & Sleep Trac,Kids' Golf Clubs,99.95
+30,303,38,Garmin Forerunner 910xt Gps Watch,Kids' Golf Clubs,399.99
+31,305,38,Mio Alpha Heart Rate Monitor/sport Watch,Kids' Golf Clubs,199
+32,306,38,Polar Ft4 Heart Rate Monitor,Kids' Golf Clubs,89.99
+33,311,38,Polar Loop Activity Tracker,Kids' Golf Clubs,109.95
+34,359,16,Nike Men's Free Tr 5.0 Tb Training Shoe,As Seen On  Tv!,99.99
+35,364,17,Total Gym 1400,Cleats,299.99
+36,365,17,Perfect Fitness Perfect Rip Deck,Cleats,59.99
+37,403,18,Nike Men's Cj Elite 2 Td Football Cleat,Men's Footwear,129.99
+38,502,24,Nike Men's Dri-fit Victory Golf Polo,Women's Apparel,50
+39,564,26,Nike Men's Deutschland Weltmeister Winners Bl,Girls' Apparel,30
+40,565,26,Adidas Youth Germany Black/red Away Match Soc,Girls' Apparel,70
+41,567,26,Adidas Men's Germany Black Crest Away Tee,Girls' Apparel,25
+42,572,26,Tyr Boys' Team Digi Jammer,Girls' Apparel,39.99
+43,607,41,Garmin Approach S3 Golf Gps Watch,Trade-in,249.99
+44,625,29,Nike Men's Kobe Ix Elite Low Basketball Shoe,Shop By Sport,199.99
+45,627,29,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,39.99
+46,642,29,Columbia Men's Pfg Anchor Tough T-shirt,Shop By Sport,30
+47,646,30,Merrell Women's Grassbow Sport Hiking Shoe,Men's Golf Clubs,99.99
+48,647,30,Merrell Women's Siren Mid Waterproof Hiking B,Men's Golf Clubs,134.99
+49,652,30,Merrell Women's Grassbow Sport Waterproof Hik,Men's Golf Clubs,129.99
+50,666,30,Merrell Men's All Out Flash Trail Running Sho,Men's Golf Clubs,109.99
+51,671,31,Cleveland Golf Collegiate My Custom Wedge 588,Women's Golf Clubs,209.99
+52,677,31,Taylormade White Smoke In-12 Putter,Women's Golf Clubs,99.99
+53,691,31,Mdgolf Pittsburgh Penguins Putter,Women's Golf Clubs,79.99
+54,703,32,Top Flite Women's 2014 Xl Hybrid,Golf Apparel,19.99
+55,705,32,Cleveland Golf Women's 588 Rtx Cb Satin Chrom,Golf Apparel,119.99
+56,715,32,Taylormade Women's Rbz Sl Rescue,Golf Apparel,129.99
+57,724,33,Lija Women's Mid-length Panel Golf Shorts,Golf Shoes,100
+58,725,33,Lija Women's Button Golf Dress,Golf Shoes,108
+59,728,33,Lija Women's Eyelet Sleeveless Golf Polo,Golf Shoes,65
+60,730,33,Lija Women's Argyle Golf Polo,Golf Shoes,80
+61,743,34,Ogio Race Golf Shoes,Golf Bags & Carts,169.99
+62,768,35,Titleist Club Glove Travel Cover,Golf Gloves,299.99
+63,771,35,Clicgear Rovic Cooler Bag,Golf Gloves,39.99
+64,773,35,Titleist Small Wheeled Travel Cover,Golf Gloves,249.99
+65,775,35,Clicgear 8.0 Shoe Brush,Golf Gloves,9.99
+66,777,35,Bag Boy M330 Push Cart,Golf Gloves,79.99
+67,778,35,Bag Boy Beverage Holder,Golf Gloves,24.99
+68,786,35,Taylormade 2014 Purelite Stand Bag,Golf Gloves,179.99
+69,792,36,Hirzl Men's Hybrid Golf Glove,Golf Balls,14.99
+70,793,36,Hirzl Women's Hybrid Golf Glove,Golf Balls,14.99
+71,797,36,Hirzl Women's Soffft Flex Golf Glove,Golf Balls,17.99
+72,804,36,Glove It Women's Imperial Golf Glove,Golf Balls,19.99
+73,810,36,Glove It Women's Mod Oval Golf Glove,Golf Balls,19.99
+74,818,37,Titleist Pro V1x Golf Balls,Electronics,47.99
+75,821,37,Titleist Pro V1 High Numbers Personalized Gol,Electronics,51.99
+76,822,37,Titleist Pro V1x High Numbers Golf Balls,Electronics,47.99
+77,823,37,Titleist Pro V1x High Numbers Personalized Go,Electronics,51.99
+78,825,37,Bridgestone E6 Straight Distance Nfl Tennesse,Electronics,31.99
+79,828,37,Bridgestone E6 Straight Distance Nfl San Dieg,Electronics,31.99
+80,835,37,Bridgestone E6 Straight Distance Nfl Carolina,Electronics,31.99
+81,845,38,Garmin Approach S4 Golf Gps Watch,Kids' Golf Clubs,299.99
+82,858,38,Golfbuddy Vt3 Gps Watch,Kids' Golf Clubs,199.99
+83,860,38,Bushnell Pro X7 Jolt Slope Rangefinder,Kids' Golf Clubs,599.99
+84,885,40,Team Golf St. Louis Cardinals Putter Grip,Accessories,24.99
+85,886,40,Team Golf San Francisco Giants Putter Grip,Accessories,24.99
+86,893,40,Team Golf Pittsburgh Steelers Putter Grip,Accessories,24.99
+87,897,40,Team Golf New England Patriots Putter Grip,Accessories,24.99
+88,905,40,Team Golf Texas Longhorns Putter Grip,Accessories,24.99
+89,906,40,Team Golf Tennessee Volunteers Putter Grip,Accessories,24.99
+90,917,41,Glove It Women's Mod Oval 3-zip Carry All Gol,Trade-in,21.99
+91,924,41,Glove It Urban Brick Golf Towel,Trade-in,15.99
+92,926,41,Glove It Imperial Golf Towel,Trade-in,15.99
+93,957,43,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,299.98
+94,977,44,Eno Atlas Hammock Straps,Hunting & Shooting,29.99
+95,981,44,The North Face Women's Recon Backpack,Hunting & Shooting,99
+96,982,44,Insta-bed Neverflat Air Mattress,Hunting & Shooting,149.99
+97,1004,45,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,399.98
+98,1014,46,O'brien Men's Neoprene Life Vest,Indoor/outdoor Games,49.98
+99,1059,48,Pelican Maverick 100x Kayak,Water Sports,349.99
+100,1073,48,Pelican Sunstream 100 Kayak,Water Sports,199.99
+101,1346,59,Sports Books,Books,31.08
+102,1347,60,Baby Sweater,Baby,59.08
+103,1348,61,Cds Of Rock,Cds,11.29
+104,1349,62,Web Camera,Cameras,452.04
+105,1350,63,Children's Heaters,Children's Clothing,357.1
+106,1351,64,Dell Laptop,Computers,1500
+107,1352,65,Industrial Consumer Electronics,Consumer Electronics,252.88
+108,1353,66,Porcelain Crafts,Crafts,461.48
+109,1354,67,Dvds,Dvds,164.38
+110,1355,68,Lawn Mower,Garden,532.58
+111,1356,69,First Aid Kit,Health And Beauty,293.04
+112,1357,70,Men's Gala Suit,Men's Clothing,210.85
+113,1358,71,Rock Music,Music,260.65
+114,1359,72,Adult Dog Supplies,Pet Supplies,84.4
+115,1360,73,Smart Watch,Sporting Goods,327.75
+116,1361,74,Toys,Toys,11.54
+117,1362,75,Fighting Video Games,Video Games,39.75
+118,1363,76,Summer Dresses,Women's Clothing,215.82
