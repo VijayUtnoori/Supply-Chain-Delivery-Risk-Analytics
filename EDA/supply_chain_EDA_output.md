@@ -41,4 +41,16 @@ How many unique countries have orders been shipped to?
 | 164 |
 
 ### Key Insight
-* **Global Footprint:** Orders are shipped to **164 unique countries**, confirming a broad international supply chain network[cite: 4].
+* **Global Footprint:** Orders are shipped to **164 unique countries**, confirming a broad international supply chain network.
+
+### Question
+Which is the 2nd highest-priced product in the catalog?
+
+### Output
+| product_name | product_price |
+| :--- | ---: |
+| Dell Laptop | 1,500 |
+
+### Key Insight
+* **Price Gap:** The 2nd highest-priced product is the **Dell Laptop** at **$1,500.00**, the highest-priced item (**Sole E35 Elliptical** at **$1,999.99**)
+
