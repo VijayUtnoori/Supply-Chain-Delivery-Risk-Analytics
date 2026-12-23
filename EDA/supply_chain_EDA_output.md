@@ -54,14 +54,29 @@ Which is the 2nd highest-priced product in the catalog?
 ### Key Insight
 * **Price Gap:** The 2nd highest-priced product is the **Dell Laptop** at **$1,500.00**, the highest-priced item (**Sole E35 Elliptical** at **$1,999.99**)
 
-### Question
+### 5. Question
 Who is the highest-spending customer based on total sales?
 
-### 5. Output
+###  Output
 | customer_key | customer_name | total_sales |
 | ---: | :--- | ---: |
 | 783 | Mary Smith | 10,524.17 |
 
 ### Key Insight
 * **Top Spender:** **Mary Smith** (`customer_key: 783`) is the highest-spending customer with **$10,524.17** in total sales.
+
+
+### 6. Question
+Which top 3 countries generate the highest number of orders?
+
+### Output
+| order_country | English Name | order_count |
+| :--- | :--- | ---: |
+| Estados Unidos | United States | 24,840 |
+| Francia | France | 13,222 |
+| Mexico | Mexico | 13,172 |
+
+### Key Insight
+* **Leading Market:** The **United States (`Estados Unidos`)** leads by a wide margin with **24,840 orders**—nearly **1.9x** the volume of the second-place market.
+* **Close Second & Third:** **France (`Francia`)** and **Mexico** are almost tied for second place at **13,222** and **13,172 orders**, respectively (a difference of just **50 orders**).
 
