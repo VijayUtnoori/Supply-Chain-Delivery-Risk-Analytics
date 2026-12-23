@@ -29,3 +29,16 @@ How many customers in the database have never placed any orders?
 ### Key Insight
 * **Full Engagement / Clean Referential Integrity:** Every customer record in `dim_customers` is associated with at least one order in `fact_orders`, resulting in **0** inactive or non-ordering customers.
 * **Data Modeling Note:** Because `dim_customers` is likely derived directly from transactional order data, this result also confirms there are no orphaned customer records in the Gold layer warehouse
+
+
+
+### 3. Question
+How many unique countries have orders been shipped to?
+
+### Output
+| order_country |
+| ---: |
+| 164 |
+
+### Key Insight
+* **Global Footprint:** Orders are shipped to **164 unique countries**, confirming a broad international supply chain network[cite: 4].
