@@ -80,3 +80,16 @@ Which top 3 countries generate the highest number of orders?
 * **Leading Market:** The **United States (`Estados Unidos`)** leads by a wide margin with **24,840 orders**—nearly **1.9x** the volume of the second-place market.
 * **Close Second & Third:** **France (`Francia`)** and **Mexico** are almost tied for second place at **13,222** and **13,172 orders**, respectively (a difference of just **50 orders**).
 
+
+### 7.Question
+Which top 3 departments generate the highest total sales?
+
+### Output
+| department_name | total_sales |
+| :--- | ---: |
+| Fan Shop | 17,113,870.54 |
+| Apparel | 7,976,255.08 |
+| Golf | 4,609,028.22 |
+
+### Key Insight
+* **Dominant Department:** **Fan Shop** is the clear revenue leader with **$17.11M** in total sales—more than **2.1x** the sales of **Apparel** ($7.98M) and **3.7x** that of **Golf** ($4.61M).
