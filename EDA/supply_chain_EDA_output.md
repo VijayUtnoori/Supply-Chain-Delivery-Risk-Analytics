@@ -43,7 +43,7 @@ How many unique countries have orders been shipped to?
 ### Key Insight
 * **Global Footprint:** Orders are shipped to **164 unique countries**, confirming a broad international supply chain network.
 
-### Question
+### 4. Question
 Which is the 2nd highest-priced product in the catalog?
 
 ### Output
@@ -53,4 +53,15 @@ Which is the 2nd highest-priced product in the catalog?
 
 ### Key Insight
 * **Price Gap:** The 2nd highest-priced product is the **Dell Laptop** at **$1,500.00**, the highest-priced item (**Sole E35 Elliptical** at **$1,999.99**)
+
+### Question
+Who is the highest-spending customer based on total sales?
+
+### 5. Output
+| customer_key | customer_name | total_sales |
+| ---: | :--- | ---: |
+| 783 | Mary Smith | 10,524.17 |
+
+### Key Insight
+* **Top Spender:** **Mary Smith** (`customer_key: 783`) is the highest-spending customer with **$10,524.17** in total sales.
 
