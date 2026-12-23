@@ -1,4 +1,4 @@
-### Question
+### 1. Question
 What are the key overall business KPIs and summary metrics across the supply chain orders dataset?
 
 ### Output
@@ -17,3 +17,15 @@ What are the key overall business KPIs and summary metrics across the supply cha
 * **Scale & Volume:** The business generated **$36.78M** in total sales across **180,519 orders** from **20,652 active customers**
 * **Product & Operations:** Sales span **11 departments** and **118 unique products**, with an average shipping time of **3.5 days**.
 * **Discount Range:** Order item discounts range from **$0** to **$500**, indicating a mix of full-price purchases and high-value promotional orders.
+
+### 2. Question
+How many customers in the database have never placed any orders?
+
+### Output
+| customer_count |
+| ---: |
+| 0 |
+
+### Key Insight
+* **Full Engagement / Clean Referential Integrity:** Every customer record in `dim_customers` is associated with at least one order in `fact_orders`, resulting in **0** inactive or non-ordering customers.
+* **Data Modeling Note:** Because `dim_customers` is likely derived directly from transactional order data, this result also confirms there are no orphaned customer records in the Gold layer warehouse
